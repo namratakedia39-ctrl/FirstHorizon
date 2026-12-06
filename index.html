@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Horizon School | NEP-Aligned Play-Based Preschool</title>
+<meta name="description" content="First Horizon School is a joyful, NEP 2020-aligned preschool where children learn through play, activity and exploration. Playgroup, Nursery, LKG and UKG. Admissions open.">
+<meta name="theme-color" content="#0F4C5C">
+<meta property="og:title" content="First Horizon School | Where Every Child's Horizon Begins">
+<meta property="og:description" content="Play-based, activity-led, NEP 2020-aligned early learning rooted in Indian values.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Preschool",
+  "name": "First Horizon School",
+  "description": "NEP 2020-aligned, play-based preschool.",
+  "slogan": "Where Every Child's Horizon Begins"
+}
+</script>
+
+<style>
+:root{
+  --teal:#0F4C5C;
+  --teal-dark:#0A3641;
+  --sun:#F28C28;
+  --gold:#FFC857;
+  --cream:#FFF8EC;
+  --leaf:#4E9F5F;
+  --sky:#DFF3F6;
+  --coral:#E8575A;
+  --ink:#1F2D33;
+  --muted:#51646B;
+  --white:#fff;
+  --radius:22px;
+  --shadow:0 10px 30px rgba(15,76,92,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:var(--white);line-height:1.7;font-size:17px}
+h1,h2,h3,h4{font-family:'Baloo 2',cursive;line-height:1.2;color:var(--teal)}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800}
+h2{font-size:clamp(1.8rem,3.5vw,2.7rem);font-weight:700}
+h3{font-size:1.3rem;font-weight:700}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin-inline:auto}
+section{padding:80px 0}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);padding:10px 16px;z-index:999}
+.skip:focus{left:10px;top:10px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* Buttons */
+.btn{display:inline-block;padding:14px 28px;border-radius:50px;font-weight:700;font-family:'Baloo 2',cursive;font-size:1.05rem;border:2px solid transparent;cursor:pointer;transition:.25s}
+.btn-primary{background:var(--sun);color:var(--teal-dark)}
+.btn-primary:hover{background:var(--gold);transform:translateY(-3px);box-shadow:var(--shadow)}
+.btn-outline{border-color:var(--teal);color:var(--teal);background:transparent}
+.btn-outline:hover{background:var(--teal);color:var(--white)}
+.btn-light{background:var(--white);color:var(--teal)}
+.btn-light:hover{background:var(--gold)}
+
+/* Top bar */
+.topbar{background:var(--teal-dark);color:#fff;font-size:.9rem;padding:8px 0}
+.topbar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.topbar a:hover{color:var(--gold)}
+.topbar .badge{background:var(--gold);color:var(--teal-dark);padding:2px 12px;border-radius:20px;font-weight:700}
+
+/* Header */
+header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);z-index:100;box-shadow:0 2px 14px rgba(0,0,0,.07)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Baloo 2',cursive;font-weight:800;font-size:1.4rem;color:var(--teal);line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:2px;color:var(--sun);font-weight:700}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{font-weight:700;color:var(--teal);font-size:.98rem}
+nav a:hover{color:var(--sun)}
+.menu-btn{display:none;background:none;border:none;font-size:2rem;color:var(--teal);cursor:pointer}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,#FFE9B8 0%,#FFF8EC 55%,#fff 100%);padding:70px 0 0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.eyebrow{display:inline-block;background:var(--white);color:var(--teal);padding:6px 16px;border-radius:30px;font-weight:700;font-size:.9rem;box-shadow:var(--shadow);margin-bottom:18px}
+.hero h1 span{color:var(--sun)}
+.hero p.lead{font-size:1.2rem;color:var(--muted);margin:18px 0 28px;max-width:540px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-wave{margin-top:-2px;line-height:0}
+
+/* Trust strip */
+.strip{background:var(--teal);color:#fff;padding:26px 0}
+.strip .container{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.strip strong{display:block;font-family:'Baloo 2',cursive;font-size:1.15rem;color:var(--gold)}
+.strip span{font-size:.92rem;opacity:.92}
+
+/* Section headings */
+.sec-head{text-align:center;max-width:720px;margin:0 auto 50px}
+.sec-head .tag{color:var(--sun);font-weight:800;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+.sec-head p{color:var(--muted);margin-top:10px}
+
+/* Cards */
+.grid{display:grid;gap:24px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--white);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);transition:.3s;border:1px solid #f0ece2}
+.card:hover{transform:translateY(-6px)}
+.icon{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:1.8rem;margin-bottom:16px}
+
+/* About */
+.about{background:var(--cream)}
+.vm .card{border-top:6px solid var(--sun)}
+.vm .card:nth-child(2){border-top-color:var(--leaf)}
+.vm .card:nth-child(3){border-top-color:var(--teal)}
+.vm p{color:var(--muted);margin-top:8px}
+
+/* Values */
+.values-wrap{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.value{background:var(--white);border-radius:var(--radius);padding:22px 12px;text-align:center;box-shadow:var(--shadow);transition:.3s}
+.value:hover{transform:translateY(-8px) rotate(-1deg)}
+.value b{display:block;font-family:'Baloo 2',cursive;font-size:3rem;line-height:1;color:var(--sun)}
+.value:nth-child(even) b{color:var(--leaf)}
+.value h4{font-size:1rem;margin:6px 0 4px}
+.value p{font-size:.82rem;color:var(--muted);line-height:1.4}
+
+/* Domains */
+.domains{background:var(--sky)}
+.domain{text-align:center}
+.domain .icon{margin-inline:auto}
+
+/* Programmes */
+.prog{position:relative;overflow:hidden}
+.prog .age{display:inline-block;background:var(--gold);color:var(--teal-dark);font-weight:800;padding:3px 14px;border-radius:20px;font-size:.85rem;margin-bottom:10px}
+.prog ul{list-style:none;margin-top:12px}
+.prog li{padding-left:24px;position:relative;font-size:.95rem;margin-bottom:6px;color:var(--muted)}
+.prog li::before{content:"✿";position:absolute;left:0;color:var(--sun)}
+.prog .top{height:8px;position:absolute;top:0;left:0;right:0}
+
+/* Day timeline */
+.day{background:var(--cream)}
+.timeline{max-width:820px;margin:auto;position:relative}
+.timeline::before{content:"";position:absolute;left:96px;top:0;bottom:0;width:4px;background:repeating-linear-gradient(var(--sun) 0 10px,transparent 10px 18px)}
+.t-item{display:grid;grid-template-columns:80px 1fr;gap:42px;margin-bottom:26px;position:relative;align-items:start}
+.t-item::after{content:"";position:absolute;left:88px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--sun);border:4px solid var(--cream)}
+.t-time{font-family:'Baloo 2',cursive;font-weight:700;color:var(--teal);text-align:right}
+.t-box{background:#fff;border-radius:16px;padding:16px 22px;box-shadow:var(--shadow)}
+.t-box h4{font-size:1.1rem}
+.t-box p{font-size:.93rem;color:var(--muted)}
+.note{text-align:center;font-size:.88rem;color:var(--muted);margin-top:18px}
+
+/* Signature */
+.sig .card{text-align:center}
+.sig .icon{margin-inline:auto;width:76px;height:76px;font-size:2.2rem}
+
+/* Assessment / Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.checks{list-style:none;margin-top:16px}
+.checks li{padding:8px 0 8px 36px;position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.panel{background:linear-gradient(135deg,var(--teal),#17707F);color:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+.panel h3{color:var(--gold);margin-bottom:10px}
+.panel p{opacity:.95}
+.bar{margin:12px 0}
+.bar span{display:flex;justify-content:space-between;font-size:.9rem;font-weight:700}
+.bar div{height:10px;background:rgba(255,255,255,.2);border-radius:10px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:10px}
+
+/* NEP */
+.nep{background:var(--teal);color:#fff}
+.nep h2,.nep h3{color:#fff}
+.nep .sec-head p{color:#d3e6ea}
+.nep .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);box-shadow:none;color:#fff}
+.nep .card p{color:#d3e6ea;font-size:.95rem}
+.nep .card h3{color:var(--gold)}
+
+/* Safety */
+.safe .card{display:flex;gap:16px;align-items:flex-start;padding:22px}
+.safe .icon{margin:0;flex:none;background:var(--sky)}
+.safe p{font-size:.92rem;color:var(--muted)}
+
+/* Admissions */
+.adm{background:var(--cream)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:28px 18px 22px;text-align:center;box-shadow:var(--shadow);position:relative;counter-increment:s}
+.step::before{content:counter(s);position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:42px;height:42px;border-radius:50%;background:var(--sun);color:var(--teal-dark);font-family:'Baloo 2',cursive;font-weight:800;font-size:1.3rem;display:grid;place-items:center;border:4px solid var(--cream)}
+.step h4{margin:8px 0 4px;font-size:1.05rem}
+.step p{font-size:.88rem;color:var(--muted);line-height:1.5}
+.adm-cta{text-align:center;margin-top:44px}
+
+/* FAQ */
+details{background:#fff;border:1px solid #eadfca;border-radius:16px;margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}
+summary{cursor:pointer;padding:18px 24px;font-weight:700;color:var(--teal);font-family:'Baloo 2',cursive;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--sun);line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 24px 20px;color:var(--muted)}
+.faq-wrap{max-width:820px;margin:auto}
+
+/* Contact */
+.contact{background:linear-gradient(135deg,var(--teal-dark),var(--teal));color:#fff}
+.contact h2{color:#fff}
+.contact .info p{margin:10px 0;color:#d3e6ea}
+.contact .info a{color:var(--gold);font-weight:700}
+form{background:#fff;color:var(--ink);padding:34px;border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+label{font-weight:700;font-size:.92rem;color:var(--teal);display:block;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:12px 14px;border:2px solid #dfe6e8;border-radius:12px;font:inherit;background:#fbfdfd}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sun)}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:16px 0;font-size:.85rem;color:var(--muted)}
+.consent input{width:auto;margin-top:5px}
+.form-msg{margin-top:12px;font-weight:700;color:var(--leaf)}
+
+/* Footer */
+footer{background:#07242c;color:#bcd0d5;padding:56px 0 24px;font-size:.93rem}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:var(--gold);margin-bottom:12px;font-size:1.1rem}
+footer li{list-style:none;margin-bottom:7px}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;text-align:center;font-size:.85rem}
+
+/* Floating WhatsApp */
+.wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:1.9rem;box-shadow:0 8px 22px rgba(0,0,0,.3);z-index:90;transition:.25s}
+.wa:hover{transform:scale(1.1)}
+
+/* Animations */
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.show{opacity:1;transform:none}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sun-rays{transform-origin:260px 250px;animation:spin 60s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* Responsive */
+@media(max-width:1000px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:1fr 1fr}
+  .values-wrap{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:36px}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .strip .container{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  section{padding:56px 0}
+  .menu-btn{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;display:none;box-shadow:0 12px 20px rgba(0,0,0,.1)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:20px;gap:16px;align-items:flex-start}
+  .g3,.g4,.g2{grid-template-columns:1fr}
+  .values-wrap{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .timeline::before{left:12px}
+  .t-item{grid-template-columns:1fr;gap:6px;padding-left:40px}
+  .t-item::after{left:4px}
+  .t-time{text-align:left}
+  .topbar .container{justify-content:center;text-align:center}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="badge">Admissions Open</span> &nbsp;Playgroup · Nursery · LKG · UKG</span>
+    <span>📞 <a data-phone-link href="#"><span data-phone></span></a> &nbsp;|&nbsp; ✉️ <a data-email-link href="#"><span data-email></span></a></span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="First Horizon School home">
+      <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="32" fill="#FFF1CF"/>
+        <circle cx="32" cy="38" r="13" fill="#F28C28"/>
+        <path d="M6 44 Q32 30 58 44 L58 64 L6 64Z" fill="#4E9F5F"/>
+        <path d="M6 50 Q32 40 58 50 L58 64 L6 64Z" fill="#0F4C5C"/>
+      </svg>
+      <span>First Horizon<small>SCHOOL</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" id="menuBtn">☰</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#day">A Day Here</a></li>
+        <li><a href="#nep">Our Approach</a></li>
+        <li><a href="#safety">Safety</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a class="btn btn-primary" style="padding:9px 22px" href="#contact">Enquire Now</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding-bottom:0">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">🌅 NEP 2020 Aligned · Play-Based · Activity-Led</span>
+      <h1>Where Every Child's <span>Horizon</span> Begins</h1>
+      <p class="lead">A joyful preschool where children learn through play, activity and exploration, rooted in Indian values and ready to explore every horizon.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Book a Campus Visit</a>
+        <a href="#about" class="btn btn-outline">Discover Our Philosophy</a>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <svg viewBox="0 0 520 400" role="img" aria-label="Illustration of a sunrise over green hills with happy children's balloons">
+        <g class="sun-rays">
+          <g stroke="#FFC857" stroke-width="8" stroke-linecap="round">
+            <line x1="260" y1="95" x2="260" y2="60"/><line x1="260" y1="405" x2="260" y2="440"/>
+            <line x1="105" y1="250" x2="70" y2="250"/><line x1="415" y1="250" x2="450" y2="250"/>
+            <line x1="150" y1="140" x2="125" y2="115"/><line x1="370" y1="140" x2="395" y2="115"/>
+            <line x1="150" y1="360" x2="125" y2="385"/><line x1="370" y1="360" x2="395" y2="385"/>
+          </g>
+        </g>
+        <circle cx="260" cy="250" r="125" fill="#FFC857" opacity=".35"/>
+        <circle cx="260" cy="250" r="95" fill="#F28C28"/>
+        <g class="float" style="animation-delay:.5s"><ellipse cx="90" cy="90" rx="42" ry="16" fill="#fff"/><ellipse cx="120" cy="80" rx="30" ry="18" fill="#fff"/></g>
+        <g class="float" style="animation-delay:1.5s"><ellipse cx="420" cy="60" rx="38" ry="14" fill="#fff"/><ellipse cx="445" cy="52" rx="26" ry="15" fill="#fff"/></g>
+        <path d="M0 300 Q130 230 260 300 T520 290 L520 400 L0 400Z" fill="#4E9F5F"/>
+        <path d="M0 340 Q150 290 300 340 T520 335 L520 400 L0 400Z" fill="#0F4C5C"/>
+        <!-- balloons -->
+        <g class="float">
+          <line x1="150" y1="250" x2="170" y2="330" stroke="#0F4C5C"/><ellipse cx="150" cy="235" rx="18" ry="22" fill="#E8575A"/>
+          <line x1="200" y1="240" x2="190" y2="330" stroke="#0F4C5C"/><ellipse cx="200" cy="225" rx="18" ry="22" fill="#FFC857"/>
+          <line x1="350" y1="240" x2="340" y2="330" stroke="#0F4C5C"/><ellipse cx="350" cy="225" rx="18" ry="22" fill="#5CC4D6"/>
+          <line x1="395" y1="255" x2="370" y2="330" stroke="#0F4C5C"/><ellipse cx="395" cy="240" rx="18" ry="22" fill="#fff"/>
+        </g>
+        <!-- children -->
+        <g>
+          <circle cx="175" cy="335" r="14" fill="#F4C7A1"/><rect x="163" y="348" width="24" height="34" rx="10" fill="#E8575A"/>
+          <circle cx="260" cy="328" r="16" fill="#D9A27A"/><rect x="246" y="343" width="28" height="40" rx="12" fill="#FFC857"/>
+          <circle cx="345" cy="335" r="14" fill="#E3B48F"/><rect x="333" y="348" width="24" height="34" rx="10" fill="#5CC4D6"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-wave">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" height="60" width="100%" aria-hidden="true"><path d="M0 40 Q360 100 720 40 T1440 40 V80 H0Z" fill="#0F4C5C"/></svg>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="container">
+    <div><strong>NEP 2020 &amp; NCF-FS</strong><span>Aligned curriculum</span></div>
+    <div><strong>Play &amp; Activity</strong><span>No rote, no exam pressure</span></div>
+    <div><strong>Mother-Tongue First</strong><span>Multilingual confidence</span></div>
+    <div><strong>Holistic Assessment</strong><span>Portfolio &amp; 360° report</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Who We Are</span>
+      <h2>Our Vision, Mission &amp; Philosophy</h2>
+      <p>Everything we do at First Horizon begins with one belief: childhood is a time of wonder, not a race.</p>
+    </div>
+    <div class="grid g3 vm">
+      <div class="card reveal">
+        <div class="icon" style="background:#FFF0D2">🌅</div>
+        <h3>Our Vision</h3>
+        <p>To nurture joyful, confident and compassionate children who are rooted in their culture, curious about the world, and ready to explore every horizon.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon" style="background:#E3F4E6">🎯</div>
+        <h3>Our Mission</h3>
+        <p>To provide a safe, inclusive and inspiring environment where children learn through play, activity and exploration. Guided by the National Education Policy 2020, we deliver a holistic, competency-based curriculum that develops the physical, emotional, social, cognitive, linguistic and creative potential of every child, in partnership with families and the community.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon" style="background:#DFF3F6">💡</div>
+        <h3>Our Philosophy</h3>
+        <p>Every child is capable, curious and unique. Children learn best through play, movement, relationships and real-life experiences. By honouring the home language and Indian heritage while embracing global perspectives, we nurture the <strong>head, heart and hands</strong> of each learner. Wellbeing, kindness and joy are the foundation of everything we do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Our Core Values</span>
+      <h2>The H·O·R·I·Z·O·N Way</h2>
+      <p>Seven values that shape how our children learn, play and treat one another.</p>
+    </div>
+    <div class="values-wrap">
+      <div class="value reveal"><b>H</b><h4>Humility &amp; Kindness</h4><p>We care for one another</p></div>
+      <div class="value reveal"><b>O</b><h4>Openness to Diversity</h4><p>Every child belongs</p></div>
+      <div class="value reveal"><b>R</b><h4>Respect &amp; Responsibility</h4><p>For people and planet</p></div>
+      <div class="value reveal"><b>I</b><h4>Inquiry &amp; Imagination</h4><p>Asking, wondering, creating</p></div>
+      <div class="value reveal"><b>Z</b><h4>Zest for Learning</h4><p>Joy in every discovery</p></div>
+      <div class="value reveal"><b>O</b><h4>Ownership &amp; Independence</h4><p>"I can do it!"</p></div>
+      <div class="value reveal"><b>N</b><h4>Nurturing Relationships</h4><p>Secure, loving bonds</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOMAINS -->
+<section class="domains" id="domains">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Whole-Child Development</span>
+      <h2>Five Domains. One Happy Child.</h2>
+      <p>Our curriculum nurtures every aspect of your child's growth, as envisioned in the National Curriculum Framework for Foundational Stage.</p>
+    </div>
+    <div class="grid g4" style="grid-template-columns:repeat(5,1fr)">
+      <div class="card domain reveal"><div class="icon" style="background:#FFE3D0">🤸</div><h3>Physical &amp; Motor</h3><p style="font-size:.9rem;color:var(--muted)">Running, climbing, balancing, fine-motor play, yoga</p></div>
+      <div class="card domain reveal"><div class="icon" style="background:#FFE0E1">💛</div><h3>Socio-Emotional &amp; Ethical</h3><p style="font-size:.9rem;color:var(--muted)">Empathy, sharing, self-regulation, values</p></div>
+      <div class="card domain reveal"><div class="icon" style="background:#E3F4E6">🧩</div><h3>Cognitive</h3><p style="font-size:.9rem;color:var(--muted)">Problem-solving, sorting, patterns, reasoning</p></div>
+      <div class="card domain reveal"><div class="icon" style="background:#DFF3F6">📖</div><h3>Language &amp; Early Numeracy</h3><p style="font-size:.9rem;color:var(--muted)">Stories, rhymes, conversation, number sense</p></div>
+      <div class="card domain reveal"><div class="icon" style="background:#FFF0D2">🎨</div><h3>Aesthetic &amp; Cultural</h3><p style="font-size:.9rem;color:var(--muted)">Art, music, dance, folk traditions</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMMES -->
+<section id="programmes">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Our Programmes</span>
+      <h2>A Joyful Learning Journey, Step by Step</h2>
+      <p>Age-appropriate programmes that grow with your child. Age criteria follow state guidelines.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card prog reveal"><div class="top" style="background:var(--coral)"></div>
+        <span class="age">2 – 3 years</span><h3>🌱 Playgroup</h3>
+        <p style="color:var(--muted);font-size:.95rem">A gentle first step into school life.</p>
+        <ul><li>Sensory play &amp; exploration</li><li>Rhymes, songs &amp; stories</li><li>Settling in with loving care</li><li>Early self-help skills</li></ul>
+      </div>
+      <div class="card prog reveal"><div class="top" style="background:var(--sun)"></div>
+        <span class="age">3 – 4 years</span><h3>🌼 Nursery</h3>
+        <p style="color:var(--muted);font-size:.95rem">Curiosity takes the lead.</p>
+        <ul><li>Learning centres &amp; free play</li><li>Colours, shapes &amp; counting</li><li>Mother-tongue conversation</li><li>Art, music &amp; movement</li></ul>
+      </div>
+      <div class="card prog reveal"><div class="top" style="background:var(--leaf)"></div>
+        <span class="age">4 – 5 years</span><h3>🌻 LKG</h3>
+        <p style="color:var(--muted);font-size:.95rem">Building foundations through doing.</p>
+        <ul><li>Phonemic awareness through sound games</li><li>Hands-on early maths</li><li>Projects &amp; Nature Lab</li><li>Teamwork &amp; responsibility</li></ul>
+      </div>
+      <div class="card prog reveal"><div class="top" style="background:var(--teal)"></div>
+        <span class="age">5 – 6 years</span><h3>🌳 UKG</h3>
+        <p style="color:var(--muted);font-size:.95rem">Confident, ready for Grade 1.</p>
+        <ul><li>Early reading &amp; emergent writing</li><li>Number operations with manipulatives</li><li>Inquiry projects &amp; showcases</li><li>Leadership &amp; independence</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DAY -->
+<section class="day" id="day">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">A Day at First Horizon</span>
+      <h2>A Rhythm Children Love</h2>
+      <p>A balanced day of play, learning, movement and rest.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal"><div class="t-time">Welcome</div><div class="t-box"><h4>🤗 Arrival &amp; Free Play</h4><p>A warm greeting and a calm start with chosen activities.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Circle</div><div class="t-box"><h4>🔔 Circle Time</h4><p>Feelings check-in, songs, conversation and the Question of the Day.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Explore</div><div class="t-box"><h4>🧱 Learning Centres</h4><p>Sensorial, language, construction, pretend play, art and nature.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Nourish</div><div class="t-box"><h4>🍎 Snack &amp; Social Time</h4><p>Healthy eating habits, manners and friendship.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Move</div><div class="t-box"><h4>🌳 Outdoor Play &amp; Yoga</h4><p>Traditional games, free movement and mindfulness.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Create</div><div class="t-box"><h4>🎨 Story, Art &amp; Music</h4><p>Storytelling, craft, puppetry and rhythm.</p></div></div>
+      <div class="t-item reveal"><div class="t-time">Reflect</div><div class="t-box"><h4>🌇 Reflection &amp; Goodbye</h4><p>Sharing the day's discoveries and a happy farewell.</p></div></div>
+    </div>
+    <p class="note">Timings vary by programme and are shared during your campus visit.</p>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section class="sig" id="signature">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Signature Experiences</span>
+      <h2>Head · Heart · Hands</h2>
+      <p>Weekly experiences that turn curiosity into capability.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card reveal"><div class="icon" style="background:#FFE3D0">🛠️</div><h3>Maker Time</h3><p style="color:var(--muted);font-size:.93rem">Building, tinkering and creating with blocks, clay and loose parts.</p></div>
+      <div class="card reveal"><div class="icon" style="background:#E3F4E6">🌿</div><h3>Nature Lab</h3><p style="color:var(--muted);font-size:.93rem">Planting, observing insects and exploring seasons in our garden.</p></div>
+      <div class="card reveal"><div class="icon" style="background:#DFF3F6">📚</div><h3>Story Studio</h3><p style="color:var(--muted);font-size:.93rem">Folktales, puppetry and drama in the home language and beyond.</p></div>
+      <div class="card reveal"><div class="icon" style="background:#FFE0E1">🧘</div><h3>Movement &amp; Mindfulness</h3><p style="color:var(--muted);font-size:.93rem">Yoga, breathing and traditional games like lagori and kho-kho.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSESSMENT -->
+<section style="background:var(--cream)" id="assessment">
+  <div class="container split">
+    <div class="reveal">
+      <span class="tag" style="color:var(--sun);font-weight:800;letter-spacing:2px;font-size:.85rem">HOW WE ASSESS</span>
+      <h2 style="margin:6px 0 12px">No Exams. Just Real Growth.</h2>
+      <p style="color:var(--muted)">We follow NEP's holistic, competency-based approach. Teachers observe, document and celebrate each child's progress, so parents see the whole picture.</p>
+      <ul class="checks">
+        <li>Daily observation by trained educators</li>
+        <li>A personal developmental <strong>portfolio</strong> for each child</li>
+        <li>A <strong>360° progress report</strong> shared with parents</li>
+        <li>Student-led showcases instead of tests</li>
+        <li>Regular parent-teacher conversations</li>
+      </ul>
+    </div>
+    <div class="panel reveal">
+      <h3>Sample 360° Snapshot</h3>
+      <p style="margin-bottom:14px;font-size:.92rem">Illustrative example only.</p>
+      <div class="bar"><span>Physical &amp; Motor <em style="font-style:normal">Growing</em></span><div><i style="width:70%"></i></div></div>
+      <div class="bar"><span>Socio-Emotional <em style="font-style:normal">Thriving</em></span><div><i style="width:85%"></i></div></div>
+      <div class="bar"><span>Cognitive <em style="font-style:normal">Growing</em></span><div><i style="width:65%"></i></div></div>
+      <div class="bar"><span>Language &amp; Numeracy <em style="font-style:normal">Emerging</em></span><div><i style="width:50%"></i></div></div>
+      <div class="bar"><span>Creative &amp; Cultural <em style="font-style:normal">Thriving</em></span><div><i style="width:90%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEP -->
+<section class="nep" id="nep">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Our Approach</span>
+      <h2>Aligned with NEP 2020 &amp; NCF-FS</h2>
+      <p>India's national policy recommends play-based, activity-based learning in the early years. That is our everyday practice.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><h3>🎲 Play-Based Learning</h3><p>Children learn concepts through games, toys, stories and exploration, never through rote or heavy bags.</p></div>
+      <div class="card reveal"><h3>🗣️ Mother Tongue First</h3><p>The home language is the foundation. English and Hindi or the regional language are introduced gradually and joyfully.</p></div>
+      <div class="card reveal"><h3>🪔 Rooted in India</h3><p>Folk tales, festivals, art, music and traditional games connect children to their heritage, with a global outlook.</p></div>
+      <div class="card reveal"><h3>🔢 Foundational Literacy &amp; Numeracy</h3><p>Built through songs, manipulatives and real-life contexts: concrete, then pictorial, then abstract.</p></div>
+      <div class="card reveal"><h3>🤝 Inclusion &amp; Equity</h3><p>Every child is valued, whatever their ability, background or language.</p></div>
+      <div class="card reveal"><h3>👨‍👩‍👧 Parents as Partners</h3><p>Families are co-educators, through workshops, open days and regular communication.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<section class="safe" id="safety">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Safety &amp; Care</span>
+      <h2>A Safe Place to Grow</h2>
+      <p>Your child's safety and wellbeing come before everything else.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><div class="icon">🛡️</div><div><h3>Secure Campus</h3><p>Controlled entry, visitor management and authorised pick-up only.</p></div></div>
+      <div class="card reveal"><div class="icon">👩‍🏫</div><div><h3>Verified, Trained Staff</h3><p>Background-verified educators, trained in early childhood care.</p></div></div>
+      <div class="card reveal"><div class="icon">🧸</div><div><h3>Child Protection Policy</h3><p>A clear, POCSO-compliant policy for every adult on campus.</p></div></div>
+      <div class="card reveal"><div class="icon">🧼</div><div><h3>Health &amp; Hygiene</h3><p>Clean, sanitised spaces, first-aid readiness and emergency protocols.</p></div></div>
+      <div class="card reveal"><div class="icon">🔥</div><div><h3>Fire &amp; Building Safety</h3><p>Safety-certified premises with regular drills.</p></div></div>
+      <div class="card reveal"><div class="icon">🚌</div><div><h3>Safe Transport</h3><p>Trained attendants and verified drivers, where transport is offered.</p></div></div>
+    </div>
+    <p class="note">Please confirm each point matches your campus before publishing, and display actual certificates in the Downloads section.</p>
+  </div>
+</section>
+
+<!-- ADMISSIONS -->
+<section class="adm" id="admissions">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Admissions</span>
+      <h2>Joining First Horizon is Simple</h2>
+      <p>Five easy steps to begin your child's journey with us.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>Enquire</h4><p>Fill the form or call or WhatsApp us.</p></div>
+      <div class="step reveal"><h4>Visit</h4><p>Tour the campus and meet our team.</p></div>
+      <div class="step reveal"><h4>Interact</h4><p>A friendly, informal meeting with your child. No test.</p></div>
+      <div class="step reveal"><h4>Documents</h4><p>Submit the required documents.</p></div>
+      <div class="step reveal"><h4>Welcome!</h4><p>Confirm admission and begin the adventure.</p></div>
+    </div>
+    <div class="adm-cta"><a href="#contact" class="btn btn-primary">Start Your Enquiry</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="tag">Questions Parents Ask</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-wrap">
+      <details><summary>What is NEP 2020 and how does it affect my child's preschool years?</summary><p>NEP 2020 treats ages 3 to 8 as one Foundational Stage, built on play-based and activity-based learning, the mother tongue, and holistic development, with no pressure of exams or rote learning. First Horizon's whole curriculum is designed around this.</p></details>
+      <details><summary>Will my child learn to read and write?</summary><p>Yes, at the right pace. We start with listening, speaking, stories and sound games, then move into early reading and writing in LKG and UKG, so children become confident readers who enjoy books.</p></details>
+      <details><summary>Which languages do you use in the classroom?</summary><p>We begin with the child's home language and gradually introduce English and Hindi or the regional language through songs, stories and conversation.</p></details>
+      <details><summary>Do you conduct exams or tests?</summary><p>No. We assess through observation, portfolios and a 360° progress report that shows your child's growth across all five domains.</p></details>
+      <details><summary>What is the minimum age for admission?</summary><p>Playgroup begins at around 2 years. Exact age criteria follow state guidelines. Please contact the admissions team for the current cut-off dates.</p></details>
+      <details><summary>How do you keep children safe?</summary><p>Through controlled entry, verified staff, authorised pick-up, a child protection policy and hygiene and emergency protocols. Ask us for a full walkthrough during your visit.</p></details>
+      <details><summary>How can I visit the school?</summary><p>Use the enquiry form below, or call or WhatsApp us, to book a campus visit at a time convenient for you.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container split" style="align-items:start">
+    <div class="info reveal">
+      <span style="color:var(--gold);font-weight:800;letter-spacing:2px;font-size:.85rem">GET IN TOUCH</span>
+      <h2 style="margin:6px 0 14px">Come, See Our Horizon</h2>
+      <p>Book a campus visit and see for yourself how your child will learn, play and grow with us.</p>
+      <p>📍 <span data-address></span></p>
+      <p>📞 <a data-phone-link href="#"><span data-phone></span></a></p>
+      <p>✉️ <a data-email-link href="#"><span data-email></span></a></p>
+      <p>🕘 <span data-hours></span></p>
+      <p style="margin-top:20px"><a class="btn btn-light" data-wa-link href="#" target="_blank" rel="noopener">💬 Chat on WhatsApp</a></p>
+    </div>
+    <form id="enquiryForm" class="reveal" novalidate>
+      <h3 style="margin-bottom:6px">Admission Enquiry</h3>
+      <label for="pname">Parent's Name *</label>
+      <input id="pname" name="pname" required autocomplete="name">
+      <label for="phone">Phone / WhatsApp *</label>
+      <input id="phone" name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,15}">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+      <label for="age">Child's Age Group *</label>
+      <select id="age" name="age" required>
+        <option value="">Select</option>
+        <option>Playgroup (2–3 yrs)</option>
+        <option>Nursery (3–4 yrs)</option>
+        <option>LKG (4–5 yrs)</option>
+        <option>UKG (5–6 yrs)</option>
+      </select>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="3"></textarea>
+      <div class="consent">
+        <input type="checkbox" id="consent" required>
+        <label for="consent" style="font-weight:400;margin:0;color:var(--muted)">I agree to be contacted by First Horizon School about this enquiry and consent to my details being used for this purpose, as per the <a href="#" style="text-decoration:underline">Privacy Policy</a>.</label>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%">Send Enquiry</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <h4>First Horizon School</h4>
+        <p>Where every child's horizon begins. A play-based, NEP-aligned preschool rooted in values and rising with joy.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#about">About Us</a></li><li><a href="#programmes">Programmes</a></li><li><a href="#day">A Day Here</a></li><li><a href="#nep">Our Approach</a></li></ul>
+      </div>
+      <div>
+        <h4>Parents</h4>
+        <ul><li><a href="#admissions">Admissions</a></li><li><a href="#safety">Safety</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Policies</h4>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Child Protection Policy</a></li><li><a href="#">Refund Policy</a></li></ul>
+      </div>
+    </div>
+    <div class="copy">© <span id="yr"></span> First Horizon School. All rights reserved. Photographs of children are published only with written parental consent.</div>
+  </div>
+</footer>
+
+<a class="wa" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const CONFIG = {
+  phone:    "+91 98765 43210",          // shown on site
+  whatsapp: "919876543210",             // country code + number, no + or spaces
+  email:    "admissions@firsthorizonschool.in",
+  address:  "Your full school address, City, State, PIN",
+  hours:    "Mon – Fri, 9:00 AM – 4:00 PM · Sat, 9:00 AM – 1:00 PM"
+};
+/* =================================== */
+
+// Fill contact details
+document.querySelectorAll("[data-phone]").forEach(e=>e.textContent=CONFIG.phone);
+document.querySelectorAll("[data-email]").forEach(e=>e.textContent=CONFIG.email);
+document.querySelectorAll("[data-address]").forEach(e=>e.textContent=CONFIG.address);
+document.querySelectorAll("[data-hours]").forEach(e=>e.textContent=CONFIG.hours);
+document.querySelectorAll("[data-phone-link]").forEach(e=>e.href="tel:"+CONFIG.phone.replace(/\s/g,""));
+document.querySelectorAll("[data-email-link]").forEach(e=>e.href="mailto:"+CONFIG.email);
+document.querySelectorAll("[data-wa-link]").forEach(e=>e.href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Hello First Horizon School, I would like to know more about admissions."));
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+// Mobile menu
+const menuBtn=document.getElementById("menuBtn"), nav=document.getElementById("nav");
+menuBtn.addEventListener("click",()=>{
+  const open=nav.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded",open);
+  menuBtn.textContent=open?"✕":"☰";
+});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.textContent="☰"}));
+
+// Scroll reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+// Enquiry form: opens WhatsApp with the details (works with no server).
+// To store enquiries in a spreadsheet/email instead, see the note below the code.
+document.getElementById("enquiryForm").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  const f=this, msg=document.getElementById("formMsg");
+  if(!f.pname.value.trim()||!f.phone.value.trim()||!f.age.value||!f.consent.checked){
+    msg.style.color="#B3261E";
+    msg.textContent="Please fill the required fields and tick the consent box.";
+    return;
+  }
+  const text=`New Admission Enquiry%0AParent: ${encodeURIComponent(f.pname.value)}%0APhone: ${encodeURIComponent(f.phone.value)}%0AEmail: ${encodeURIComponent(f.email.value)}%0AProgramme: ${encodeURIComponent(f.age.value)}%0AMessage: ${encodeURIComponent(f.msg.value)}`;
+  msg.style.color="#2E7D32";
+  msg.textContent="Thank you! Opening WhatsApp to send your enquiry…";
+  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${text}`,"_blank");
+  f.reset();
+});
+</script>
+</body>
+</html>
