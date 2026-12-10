@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://namratakedia39-ctrl.github.io/FirstHorizon/sitemap.xml
